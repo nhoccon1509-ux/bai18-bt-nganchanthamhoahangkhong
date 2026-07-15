@@ -1,0 +1,7 @@
+
+Độ cao: 50m | Pin 99%
+Độ cao: 30m | Pin 98%
+{altitude: 30, battery: 98}
+Độ cao: 120m | Pin 97%
+Độ cao: 120mười métm | Pin 96%
+{altitude: '120mười mét', battery: 96}
